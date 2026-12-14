@@ -1,0 +1,597 @@
+﻿Build1=Default,b4a.example
+File1=AUDIO_ASSETS_README.txt
+File10=dron_tutorial.png
+File100=spr_fx_muzzle_carga3_2.png
+File101=spr_fx_muzzle_carga3_2_izq.png
+File102=spr_fx_muzzle_carga3_3.png
+File103=spr_fx_muzzle_carga3_3_izq.png
+File104=spr_fx_muzzle_carga3_4.png
+File105=spr_fx_muzzle_carga3_4_izq.png
+File106=spr_headgunner_red.png
+File107=spr_meteor.png
+File108=spr_meteor_vertical.png
+File109=spr_proy_carga1_1.png
+File11=dron_tutorial_izq.png
+File110=spr_proy_carga1_1_izq.png
+File111=spr_proy_carga1_2.png
+File112=spr_proy_carga1_2_izq.png
+File113=spr_proy_carga1_3.png
+File114=spr_proy_carga1_3_izq.png
+File115=spr_proy_carga1_4.png
+File116=spr_proy_carga1_4_izq.png
+File117=spr_proy_carga1_5.png
+File118=spr_proy_carga1_5_izq.png
+File119=spr_proy_carga2_1.png
+File12=dron_tutorial_raw.png
+File120=spr_proy_carga2_1_izq.png
+File121=spr_proy_carga2_2.png
+File122=spr_proy_carga2_2_izq.png
+File123=spr_proy_carga2_3.png
+File124=spr_proy_carga2_3_izq.png
+File125=spr_proy_carga3_1.png
+File126=spr_proy_carga3_1_izq.png
+File127=spr_proy_carga3_2.png
+File128=spr_proy_carga3_2_izq.png
+File129=spr_proy_carga3_3.png
+File13=esclusa_luz_amarilla.png
+File130=spr_proy_carga3_3_izq.png
+File131=spr_proy_carga3_4.png
+File132=spr_proy_carga3_4_izq.png
+File133=spr_proy_carga3_5.png
+File134=spr_proy_carga3_5_izq.png
+File135=spr_proy_carga3_6.png
+File136=spr_proy_carga3_6_izq.png
+File137=spr_proy_lemon.png
+File138=spr_proy_lemon_izq.png
+File139=spr_proy_nova_0_1.png
+File14=esclusa_luz_roja.png
+File140=spr_proy_nova_0_1_izq.png
+File141=spr_proy_nova_0_2.png
+File142=spr_proy_nova_0_2_izq.png
+File143=spr_proy_nova_1_1.png
+File144=spr_proy_nova_1_1_izq.png
+File145=spr_proy_nova_1_2.png
+File146=spr_proy_nova_1_2_izq.png
+File147=spr_wheelhog.png
+File148=stage_select_base.png
+File149=titan_parado.png
+File15=esclusa_luz_verde.png
+File150=torreta_tutorial.png
+File151=torreta_tutorial_izq.png
+File152=torreta_tutorial_raw.png
+File153=volador_disparando.png
+File154=volador_parado.png
+File155=volcan_lava.jfif
+File156=volcan_lava.png
+File157=volcan_plat.jfif
+File158=volcan_plat.png
+File159=volcan_sky.jfif
+File16=esclusa_marco.png
+File160=volcan_sky.png
+File161=volcan_track.jfif
+File162=volcan_track.png
+File17=esclusa_puerta.png
+File18=fondo.png
+File19=fondo_crusher.jfif
+File2=botonRanking.png
+File20=fondo_crusher.jpg
+File21=fondo_crusher.png
+File22=fondo_phantom.jfif
+File23=fondo_phantom.jpg
+File24=fondo_phantom.png
+File25=fondo_sigma.jfif
+File26=fondo_sigma.jpg
+File27=fondo_sigma.png
+File28=fondo_titan.jfif
+File29=fondo_titan.jpg
+File3=buitre_atacando.png
+File30=fondo_titan.png
+File31=fondoCargando.png
+File32=fondologin.png
+File33=fondoRanking.png
+File34=goliath_atacando.png
+File35=goliath_idle.png
+File36=highway_sky.png
+File37=highway_sky_hd.png
+File38=highway_track.png
+File39=highway_track_hd.png
+File4=buitre_idle.png
+File40=Layout.bal
+File41=login.bal
+File42=logoJuego.png
+File43=lytRegistro.bal
+File44=map_nivel1_volcan.json
+File45=mapa_mundo.jfif
+File46=mapa_token_megaman.png
+File47=megaman_aparicion.png
+File48=megaman_dash.png
+File49=megaman_dash_disparando.png
+File5=cargando.bal
+File50=megaman_escalando.png
+File51=megaman_escalando_disparando.png
+File52=megaman_parado.png
+File53=megaman_parado_disparando.png
+File54=megaman_run.png
+File55=megaman_run_disparando.png
+File56=megaman_saltando_disparando.png
+File57=megaman_salto.png
+File58=megaman_victoria.png
+File59=Mejoras.bal
+File6=colossus_boss.png
+File60=phantom_parado.png
+File61=puerta_hoja.png
+File62=ranking.bal
+File63=runner_turorial.png
+File64=runner_tutorial.png
+File65=runner_tutorial_izq.png
+File66=runner_tutorial_raw.png
+File67=saltarin_parado.png
+File68=saltarin_saltando.png
+File69=sigma_parado.png
+File7=colossus_boss_der.png
+File70=soldado_disparando.png
+File71=soldado_parado.png
+File72=spr_dinorex.png
+File73=spr_earthcommander.png
+File74=spr_fx_impacto_carga1_1.png
+File75=spr_fx_impacto_carga1_2.png
+File76=spr_fx_impacto_carga1_3.png
+File77=spr_fx_impacto_carga1_4.png
+File78=spr_fx_impacto_carga1_5.png
+File79=spr_fx_impacto_carga2_1.png
+File8=colossus_boss_raw.png
+File80=spr_fx_impacto_carga2_2.png
+File81=spr_fx_impacto_carga2_3.png
+File82=spr_fx_impacto_carga2_4.png
+File83=spr_fx_impacto_carga2_5.png
+File84=spr_fx_impacto_carga3_1.png
+File85=spr_fx_impacto_carga3_2.png
+File86=spr_fx_impacto_carga3_3.png
+File87=spr_fx_impacto_lemon_1.png
+File88=spr_fx_impacto_lemon_2.png
+File89=spr_fx_impacto_lemon_3.png
+File9=crusher_parado.png
+File90=spr_fx_muzzle_carga1_1.png
+File91=spr_fx_muzzle_carga1_1_izq.png
+File92=spr_fx_muzzle_carga1_2.png
+File93=spr_fx_muzzle_carga1_2_izq.png
+File94=spr_fx_muzzle_carga2_1.png
+File95=spr_fx_muzzle_carga2_1_izq.png
+File96=spr_fx_muzzle_carga2_2.png
+File97=spr_fx_muzzle_carga2_2_izq.png
+File98=spr_fx_muzzle_carga3_1.png
+File99=spr_fx_muzzle_carga3_1_izq.png
+FileGroup1=Default Group
+FileGroup10=Default Group
+FileGroup100=Default Group
+FileGroup101=Default Group
+FileGroup102=Default Group
+FileGroup103=Default Group
+FileGroup104=Default Group
+FileGroup105=Default Group
+FileGroup106=Default Group
+FileGroup107=Default Group
+FileGroup108=Default Group
+FileGroup109=Default Group
+FileGroup11=Default Group
+FileGroup110=Default Group
+FileGroup111=Default Group
+FileGroup112=Default Group
+FileGroup113=Default Group
+FileGroup114=Default Group
+FileGroup115=Default Group
+FileGroup116=Default Group
+FileGroup117=Default Group
+FileGroup118=Default Group
+FileGroup119=Default Group
+FileGroup12=Default Group
+FileGroup120=Default Group
+FileGroup121=Default Group
+FileGroup122=Default Group
+FileGroup123=Default Group
+FileGroup124=Default Group
+FileGroup125=Default Group
+FileGroup126=Default Group
+FileGroup127=Default Group
+FileGroup128=Default Group
+FileGroup129=Default Group
+FileGroup13=Default Group
+FileGroup130=Default Group
+FileGroup131=Default Group
+FileGroup132=Default Group
+FileGroup133=Default Group
+FileGroup134=Default Group
+FileGroup135=Default Group
+FileGroup136=Default Group
+FileGroup137=Default Group
+FileGroup138=Default Group
+FileGroup139=Default Group
+FileGroup14=Default Group
+FileGroup140=Default Group
+FileGroup141=Default Group
+FileGroup142=Default Group
+FileGroup143=Default Group
+FileGroup144=Default Group
+FileGroup145=Default Group
+FileGroup146=Default Group
+FileGroup147=Default Group
+FileGroup148=Default Group
+FileGroup149=Default Group
+FileGroup15=Default Group
+FileGroup150=Default Group
+FileGroup151=Default Group
+FileGroup152=Default Group
+FileGroup153=Default Group
+FileGroup154=Default Group
+FileGroup155=Default Group
+FileGroup156=Default Group
+FileGroup157=Default Group
+FileGroup158=Default Group
+FileGroup159=Default Group
+FileGroup16=Default Group
+FileGroup160=Default Group
+FileGroup161=Default Group
+FileGroup162=Default Group
+FileGroup17=Default Group
+FileGroup18=Default Group
+FileGroup19=Default Group
+FileGroup2=Default Group
+FileGroup20=Default Group
+FileGroup21=Default Group
+FileGroup22=Default Group
+FileGroup23=Default Group
+FileGroup24=Default Group
+FileGroup25=Default Group
+FileGroup26=Default Group
+FileGroup27=Default Group
+FileGroup28=Default Group
+FileGroup29=Default Group
+FileGroup3=Default Group
+FileGroup30=Default Group
+FileGroup31=Default Group
+FileGroup32=Default Group
+FileGroup33=Default Group
+FileGroup34=Default Group
+FileGroup35=Default Group
+FileGroup36=Default Group
+FileGroup37=Default Group
+FileGroup38=Default Group
+FileGroup39=Default Group
+FileGroup4=Default Group
+FileGroup40=Default Group
+FileGroup41=Default Group
+FileGroup42=Default Group
+FileGroup43=Default Group
+FileGroup44=Default Group
+FileGroup45=Default Group
+FileGroup46=Default Group
+FileGroup47=Default Group
+FileGroup48=Default Group
+FileGroup49=Default Group
+FileGroup5=Default Group
+FileGroup50=Default Group
+FileGroup51=Default Group
+FileGroup52=Default Group
+FileGroup53=Default Group
+FileGroup54=Default Group
+FileGroup55=Default Group
+FileGroup56=Default Group
+FileGroup57=Default Group
+FileGroup58=Default Group
+FileGroup59=Default Group
+FileGroup6=Default Group
+FileGroup60=Default Group
+FileGroup61=Default Group
+FileGroup62=Default Group
+FileGroup63=Default Group
+FileGroup64=Default Group
+FileGroup65=Default Group
+FileGroup66=Default Group
+FileGroup67=Default Group
+FileGroup68=Default Group
+FileGroup69=Default Group
+FileGroup7=Default Group
+FileGroup70=Default Group
+FileGroup71=Default Group
+FileGroup72=Default Group
+FileGroup73=Default Group
+FileGroup74=Default Group
+FileGroup75=Default Group
+FileGroup76=Default Group
+FileGroup77=Default Group
+FileGroup78=Default Group
+FileGroup79=Default Group
+FileGroup8=Default Group
+FileGroup80=Default Group
+FileGroup81=Default Group
+FileGroup82=Default Group
+FileGroup83=Default Group
+FileGroup84=Default Group
+FileGroup85=Default Group
+FileGroup86=Default Group
+FileGroup87=Default Group
+FileGroup88=Default Group
+FileGroup89=Default Group
+FileGroup9=Default Group
+FileGroup90=Default Group
+FileGroup91=Default Group
+FileGroup92=Default Group
+FileGroup93=Default Group
+FileGroup94=Default Group
+FileGroup95=Default Group
+FileGroup96=Default Group
+FileGroup97=Default Group
+FileGroup98=Default Group
+FileGroup99=Default Group
+Group=Default Group
+Library1=core
+Library2=javaobject
+Library3=phone
+Library4=sql
+Library5=xui
+ManifestCode='This code will be applied to the manifest file during compilation.~\n~'You do not need to modify it in most cases.~\n~'See this link for for more information: https://www.b4x.com/forum/showthread.php?p=78136~\n~AddManifestText(~\n~<uses-sdk android:minSdkVersion="21" android:targetSdkVersion="35"/>~\n~<supports-screens android:largeScreens="true" ~\n~    android:normalScreens="true" ~\n~    android:smallScreens="true" ~\n~    android:anyDensity="true"/>)~\n~SetApplicationAttribute(android:icon, "@drawable/icon")~\n~SetApplicationAttribute(android:label, "$LABEL$")~\n~CreateResourceFromFile(Macro, Themes.LightTheme)~\n~'End of default text.~\n~
+Module1=ActCargando
+Module10=ClaseMejoras
+Module11=ClaseParticulas
+Module12=ClaseRenderizado
+Module13=GestorAudio
+Module14=Starter
+Module2=ActJuego
+Module3=ActRanking
+Module4=ClaseAnimacion
+Module5=ClaseBoss
+Module6=ClaseDb
+Module7=ClaseEnemigos
+Module8=ClaseGamepad
+Module9=ClaseJugador
+NumberOfFiles=162
+NumberOfLibraries=5
+NumberOfModules=14
+Version=13.4
+@EndOfDesignText@
+#Region  Project Attributes 
+	#ApplicationLabel: MegaManX
+	#VersionCode: 1
+	#VersionName: 1.0
+	#SupportedOrientations: landscape
+	#CanInstallToExternalStorage: False
+#End Region
+
+#Region  Activity Attributes 
+	#FullScreen: True
+	#IncludeTitle: False
+#End Region
+
+Sub Process_Globals
+	Private xui As XUI
+End Sub
+
+Sub Globals
+	Private txtUsuario    As EditText
+	Private txtPassword   As EditText
+	Private btnLogin      As Button
+	Private btnRegistrar  As Button
+	Private lblMensaje    As Label
+	Private lvRanking     As B4XView
+	Private btnVerRanking As Button
+
+	' --- Modal In-App del Tutorial (Estilo Cuphead) ---
+	Private pnlModalTutorial   As Panel
+	Private btnElegirTutorial  As Button
+	Private btnSaltarTutorial  As Button
+	Private lblModoEnModal     As Label
+	Private btnConfig          As Button
+End Sub
+
+Sub Activity_Create(FirstTime As Boolean)
+	Activity.LoadLayout("login")
+	btnLogin.Color = Colors.Transparent
+	btnRegistrar.Color = Colors.Transparent
+	btnVerRanking.Color = Colors.Transparent
+
+	CrearControlesPreLogin
+	CrearModalTutorialInApp
+	btnConfig.BringToFront
+End Sub
+
+Private Sub CrearControlesPreLogin
+	btnConfig.Initialize("btnConfig")
+	btnConfig.Text = "⚙"
+	btnConfig.TextSize = 22
+	btnConfig.Gravity = Gravity.CENTER
+	btnConfig.Typeface = Typeface.DEFAULT_BOLD
+
+	' Posición exacta en la esquina superior derecha:
+	Dim tamanoBtn As Int = 44dip
+	Dim margenX As Int = 100%x - tamanoBtn - 14dip
+	Dim margenY As Int = 14dip
+	Activity.AddView(btnConfig, margenX, margenY, tamanoBtn, tamanoBtn)
+	btnConfig.BringToFront
+
+	ActualizarEstiloBotonConfig
+End Sub
+
+Sub ActualizarEstiloBotonConfig
+	Dim cd As ColorDrawable
+	If Starter.modoControl = "MANDO" Then
+		' Verde neón estilo terminal cuando el gamepad está activo
+		cd.Initialize2(Colors.RGB(15, 60, 30), 10dip, 2dip, Colors.RGB(50, 255, 120))
+		btnConfig.TextColor = Colors.RGB(50, 255, 120)
+	Else
+		' Azul ciberespacio cuando los controles táctiles están activos
+		cd.Initialize2(Colors.RGB(15, 35, 75), 10dip, 2dip, Colors.RGB(0, 220, 255))
+		btnConfig.TextColor = Colors.RGB(0, 220, 255)
+	End If
+	btnConfig.Background = cd
+End Sub
+
+Sub btnConfig_Click
+	If Starter.modoControl = "MANDO" Then
+		Starter.modoControl = "TACTIL"
+		ToastMessageShow("Modo de control: TÁCTIL (Botones virtuales en pantalla)", False)
+	Else
+		Starter.modoControl = "MANDO"
+		ToastMessageShow("Modo de control: MANDO (Gamepad Bluetooth / USB activo)", False)
+	End If
+	ActualizarEstiloBotonConfig
+End Sub
+
+Sub btnLogin_Click
+	Dim usuario  As String = txtUsuario.Text.Trim
+	Dim password As String = txtPassword.Text
+
+	If usuario = "" Or password = "" Then
+		lblMensaje.Text = "Completa usuario y contraseña"
+		Return
+	End If
+
+	If Starter.MiDB.ValidarLogin(usuario, password) Then
+		Starter.usuarioActual = usuario
+		Starter.CargarPerksUsuario(usuario)
+		lblMensaje.TextColor = Colors.Green
+		lblMensaje.Text = "¡Bienvenido!"
+		MostrarModalTutorialInApp
+	Else
+		lblMensaje.TextColor = Colors.Red
+		lblMensaje.Text = "Usuario o contraseña incorrectos"
+	End If
+End Sub
+
+Sub btnRegistrar_Click
+	Dim usuario  As String = txtUsuario.Text.Trim
+	Dim password As String = txtPassword.Text
+
+	Dim errorMsg As String = Starter.MiDB.Registrar(usuario, password)
+
+	If errorMsg = "" Then
+		Starter.usuarioActual = usuario
+		Starter.CargarPerksUsuario(usuario)
+		lblMensaje.TextColor = Colors.Green
+		lblMensaje.Text = "Cuenta creada. ¡Bienvenido!"
+		MostrarModalTutorialInApp
+	Else
+		lblMensaje.TextColor = Colors.Red
+		lblMensaje.Text = errorMsg
+	End If
+End Sub
+
+Private Sub MostrarModalTutorialInApp
+	Dim p As Phone
+	p.HideKeyboard(Activity)
+	If Starter.modoControl = "MANDO" Then
+		lblModoEnModal.Text = "CONTROL ACTIVO: MANDO FISICO (PLAYSTATION)"
+		lblModoEnModal.TextColor = Colors.RGB(100, 255, 150)
+	Else
+		lblModoEnModal.Text = "CONTROL ACTIVO: PANTALLA TACTIL"
+		lblModoEnModal.TextColor = Colors.RGB(140, 220, 255)
+	End If
+	pnlModalTutorial.Visible = True
+	pnlModalTutorial.BringToFront
+End Sub
+
+Private Sub CrearModalTutorialInApp
+	pnlModalTutorial.Initialize("pnlModalTutorial")
+	pnlModalTutorial.Color = Colors.ARGB(225, 10, 14, 22)
+	pnlModalTutorial.Visible = False
+	Activity.AddView(pnlModalTutorial, 0, 0, 100%x, 100%y)
+
+	Dim cardW As Int = Min(520dip, 90%x)
+	Dim cardH As Int = Min(260dip, 88%y)
+	Dim cardX As Int = (100%x - cardW) / 2
+	Dim cardY As Int = (100%y - cardH) / 2
+
+	Dim pnlCard As Panel : pnlCard.Initialize("")
+	Dim cdCard As ColorDrawable
+	cdCard.Initialize2(Colors.RGB(28, 32, 44), 14dip, 3dip, Colors.RGB(255, 215, 0))
+	pnlCard.Background = cdCard
+	pnlModalTutorial.AddView(pnlCard, cardX, cardY, cardW, cardH)
+
+	' Titulo
+	Dim lblTitulo As Label : lblTitulo.Initialize("")
+	lblTitulo.Text = "CENTRO DE ENTRENAMIENTO // MODO CUPHEAD"
+	lblTitulo.Typeface = Typeface.DEFAULT_BOLD
+	lblTitulo.TextSize = 14.5
+	lblTitulo.TextColor = Colors.RGB(255, 215, 0)
+	lblTitulo.Gravity = Gravity.CENTER
+	pnlCard.AddView(lblTitulo, 10dip, 12dip, cardW - 20dip, 28dip)
+
+	' Linea divisoria
+	Dim pnlLine As Panel : pnlLine.Initialize("")
+	pnlLine.Color = Colors.RGB(0, 160, 220)
+	pnlCard.AddView(pnlLine, 30dip, 42dip, cardW - 60dip, 2dip)
+
+	' Descripcion
+	Dim lblDesc As Label : lblDesc.Initialize("")
+	lblDesc.Text = "Deseas jugar el tutorial didactico estilo Cuphead para aprender a moverte, saltar sobre cubos, escalar muros cilindricos con Wall Kick, disparar con el Buster y usar el Giga Attack?" & CRLF & CRLF & "Si ya dominas los controles, puedes saltar directamente a la campana oficial (Nivel 0: Autopista Central)."
+	lblDesc.Typeface = Typeface.DEFAULT
+	lblDesc.TextSize = 11.5
+	lblDesc.TextColor = Colors.RGB(215, 225, 240)
+	lblDesc.Gravity = Gravity.CENTER_HORIZONTAL + Gravity.TOP
+	pnlCard.AddView(lblDesc, 20dip, 48dip, cardW - 40dip, 110dip)
+
+	' Indicador de control activo en el modal
+	lblModoEnModal.Initialize("")
+	lblModoEnModal.Typeface = Typeface.DEFAULT_BOLD
+	lblModoEnModal.TextSize = 10.5
+	lblModoEnModal.Gravity = Gravity.CENTER_HORIZONTAL
+	pnlCard.AddView(lblModoEnModal, 20dip, 164dip, cardW - 40dip, 22dip)
+
+	' Boton SI JUGAR TUTORIAL
+	btnElegirTutorial.Initialize("btnElegirTutorial")
+	btnElegirTutorial.Text = "SI, JUGAR TUTORIAL"
+	btnElegirTutorial.Typeface = Typeface.DEFAULT_BOLD
+	btnElegirTutorial.TextSize = 12.5
+	btnElegirTutorial.TextColor = Colors.White
+	Dim cdBtnTut As ColorDrawable
+	cdBtnTut.Initialize2(Colors.RGB(0, 150, 220), 8dip, 2dip, Colors.White)
+	btnElegirTutorial.Background = cdBtnTut
+
+	' Boton NO SALTAR
+	btnSaltarTutorial.Initialize("btnSaltarTutorial")
+	btnSaltarTutorial.Text = "NO, SALTAR AL NIVEL 0"
+	btnSaltarTutorial.Typeface = Typeface.DEFAULT_BOLD
+	btnSaltarTutorial.TextSize = 12.5
+	btnSaltarTutorial.TextColor = Colors.White
+	Dim cdBtnSkip As ColorDrawable
+	cdBtnSkip.Initialize2(Colors.RGB(160, 50, 30), 8dip, 2dip, Colors.RGB(220, 100, 80))
+	btnSaltarTutorial.Background = cdBtnSkip
+
+	Dim btnW As Int = (cardW - 55dip) / 2
+	Dim btnH As Int = 46dip
+	Dim btnY As Int = cardH - btnH - 12dip
+	pnlCard.AddView(btnElegirTutorial, 20dip, btnY, btnW, btnH)
+	pnlCard.AddView(btnSaltarTutorial, cardW - btnW - 20dip, btnY, btnW, btnH)
+End Sub
+
+Sub btnElegirTutorial_Click
+	pnlModalTutorial.Visible = False
+	Starter.modoTutorialCuphead = True
+	IrAPantallaDeCarga
+End Sub
+
+Sub btnSaltarTutorial_Click
+	pnlModalTutorial.Visible = False
+	Starter.modoTutorialCuphead = False
+	Starter.nivelActual = 0
+	IrAPantallaDeCarga
+End Sub
+
+Private Sub IrAPantallaDeCarga
+	StartActivity(ActCargando)
+	Activity.Finish
+End Sub
+
+Sub Activity_Resume
+	If btnConfig.IsInitialized Then
+		ActualizarEstiloBotonConfig
+		btnConfig.BringToFront
+	End If
+End Sub
+
+Sub Activity_Pause (UserClosed As Boolean)
+End Sub
+
+Private Sub btnVerRanking_Click
+	StartActivity(ActRanking)
+	Activity.Finish
+End Sub

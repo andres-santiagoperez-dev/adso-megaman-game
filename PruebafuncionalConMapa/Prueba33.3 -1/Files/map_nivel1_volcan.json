@@ -1,0 +1,510 @@
+{
+  "compressionlevel": -1,
+  "height": 38,
+  "infinite": false,
+  "orientation": "orthogonal",
+  "renderorder": "right-down",
+  "tiledversion": "1.10.2",
+  "tileheight": 16,
+  "tilewidth": 16,
+  "type": "map",
+  "version": "1.10",
+  "width": 215,
+  "properties": [
+    { "name": "ancho_util_px", "type": "int", "value": 3440 },
+    { "name": "alto_util_px", "type": "int", "value": 600 },
+    { "name": "suelo_referencia_y", "type": "int", "value": 480 },
+    { "name": "nivel_id", "type": "string", "value": "STAGE_01_FUNDICION_VOLCANICA" }
+  ],
+  "tilesets": [],
+  "layers": [
+    {
+      "id": 1,
+      "name": "Fondo_Lejano",
+      "type": "tilelayer",
+      "visible": true,
+      "opacity": 1,
+      "x": 0,
+      "y": 0,
+      "width": 215,
+      "height": 38,
+      "parallaxx": 0.35,
+      "parallaxy": 0.9,
+      "encoding": "base64",
+      "compression": "zlib",
+      "data": "eJztwTEBAAAAwqD1T20JT6AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAtwMfqAAB",
+      "properties": [
+        { "name": "colision", "type": "bool", "value": false },
+        { "name": "descripcion", "type": "string", "value": "Siluetas de vigas y cielo volcanico rojizo" }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Terreno_Visual",
+      "type": "tilelayer",
+      "visible": true,
+      "opacity": 1,
+      "x": 0,
+      "y": 0,
+      "width": 215,
+      "height": 38,
+      "parallaxx": 1.0,
+      "parallaxy": 1.0,
+      "encoding": "base64",
+      "compression": "zlib",
+      "data": "eJztwTEBAAAAwqD1T20JT6AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAtwMfqAAB",
+      "properties": [
+        { "name": "colision", "type": "bool", "value": false },
+        { "name": "descripcion", "type": "string", "value": "Roca volcanica, asfalto reforzado y rejillas de acero" }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Colisiones_Estaticas",
+      "type": "objectgroup",
+      "color": "#1a0808",
+      "draworder": "topdown",
+      "visible": true,
+      "opacity": 1,
+      "x": 0,
+      "y": 0,
+      "objects": [
+        {
+          "id": 101,
+          "name": "suelo_inicial_sec0_y_1",
+          "class": "suelo_solido",
+          "x": 0,
+          "y": 480,
+          "width": 1000,
+          "height": 120,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            { "name": "body_type", "type": "string", "value": "static" },
+            { "name": "friction", "type": "float", "value": 0.3 },
+            { "name": "sector", "type": "string", "value": "SECTOR_0_1" }
+          ]
+        },
+        {
+          "id": 102,
+          "name": "suelo_intermedio_1",
+          "class": "suelo_solido",
+          "x": 1150,
+          "y": 480,
+          "width": 350,
+          "height": 120,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            { "name": "body_type", "type": "string", "value": "static" },
+            { "name": "friction", "type": "float", "value": 0.3 },
+            { "name": "sector", "type": "string", "value": "SECTOR_1" }
+          ]
+        },
+        {
+          "id": 103,
+          "name": "suelo_intermedio_2",
+          "class": "suelo_solido",
+          "x": 1670,
+          "y": 480,
+          "width": 230,
+          "height": 120,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            { "name": "body_type", "type": "string", "value": "static" },
+            { "name": "friction", "type": "float", "value": 0.3 },
+            { "name": "sector", "type": "string", "value": "SECTOR_2" }
+          ]
+        },
+        {
+          "id": 104,
+          "name": "suelo_entrada_tunel",
+          "class": "suelo_solido",
+          "x": 2060,
+          "y": 480,
+          "width": 40,
+          "height": 120,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            { "name": "body_type", "type": "string", "value": "static" },
+            { "name": "friction", "type": "float", "value": 0.3 },
+            { "name": "sector", "type": "string", "value": "TUNEL_APROXIMACION" }
+          ]
+        },
+        {
+          "id": 105,
+          "name": "suelo_interior_esclusa",
+          "class": "suelo_solido",
+          "x": 2100,
+          "y": 480,
+          "width": 340,
+          "height": 120,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            { "name": "body_type", "type": "string", "value": "static" },
+            { "name": "friction", "type": "float", "value": 0.3 },
+            { "name": "sector", "type": "string", "value": "ESCLUSA_PRESURIZACION" }
+          ]
+        },
+        {
+          "id": 106,
+          "name": "suelo_arena_jefe",
+          "class": "suelo_solido",
+          "x": 2440,
+          "y": 480,
+          "width": 1000,
+          "height": 120,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            { "name": "body_type", "type": "string", "value": "static" },
+            { "name": "friction", "type": "float", "value": 0.3 },
+            { "name": "sector", "type": "string", "value": "ARENA_JEFE" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Plataformas_OneWay",
+      "type": "objectgroup",
+      "color": "#3366cc",
+      "draworder": "topdown",
+      "visible": true,
+      "opacity": 1,
+      "x": 0,
+      "y": 0,
+      "objects": [
+        {
+          "id": 201,
+          "name": "plat1_fosa1_baja",
+          "class": "plat_oneway",
+          "x": 980,
+          "y": 420,
+          "width": 95,
+          "height": 16,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            { "name": "body_type", "type": "string", "value": "static" },
+            { "name": "one_way", "type": "bool", "value": true },
+            { "name": "tipo", "type": "string", "value": "PLAT_METAL" }
+          ]
+        },
+        {
+          "id": 202,
+          "name": "plat2_fosa1_alta",
+          "class": "plat_oneway",
+          "x": 1090,
+          "y": 375,
+          "width": 90,
+          "height": 16,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            { "name": "body_type", "type": "string", "value": "static" },
+            { "name": "one_way", "type": "bool", "value": true },
+            { "name": "tipo", "type": "string", "value": "PLAT_METAL" }
+          ]
+        },
+        {
+          "id": 203,
+          "name": "plat3_fosa2_central",
+          "class": "plat_oneway",
+          "x": 1530,
+          "y": 410,
+          "width": 100,
+          "height": 16,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            { "name": "body_type", "type": "string", "value": "static" },
+            { "name": "one_way", "type": "bool", "value": true },
+            { "name": "tipo", "type": "string", "value": "PLAT_METAL" }
+          ]
+        },
+        {
+          "id": 204,
+          "name": "plat4_fosa3_baja",
+          "class": "plat_oneway",
+          "x": 1885,
+          "y": 415,
+          "width": 90,
+          "height": 16,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            { "name": "body_type", "type": "string", "value": "static" },
+            { "name": "one_way", "type": "bool", "value": true },
+            { "name": "tipo", "type": "string", "value": "PLAT_METAL" }
+          ]
+        },
+        {
+          "id": 205,
+          "name": "plat5_fosa3_alta",
+          "class": "plat_oneway",
+          "x": 1985,
+          "y": 370,
+          "width": 95,
+          "height": 16,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            { "name": "body_type", "type": "string", "value": "static" },
+            { "name": "one_way", "type": "bool", "value": true },
+            { "name": "tipo", "type": "string", "value": "PLAT_METAL" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Peligros_Lava",
+      "type": "objectgroup",
+      "color": "#ff3300",
+      "draworder": "topdown",
+      "visible": true,
+      "opacity": 0.85,
+      "x": 0,
+      "y": 0,
+      "objects": [
+        {
+          "id": 301,
+          "name": "fosa_lava_1",
+          "class": "hazard_lava",
+          "x": 1000,
+          "y": 480,
+          "width": 150,
+          "height": 120,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            { "name": "is_sensor", "type": "bool", "value": true },
+            { "name": "dano", "type": "int", "value": 4 },
+            { "name": "rebote_y", "type": "float", "value": -15.0 },
+            { "name": "tipo_peligro", "type": "string", "value": "LAVA_TERMICA" }
+          ]
+        },
+        {
+          "id": 302,
+          "name": "fosa_lava_2",
+          "class": "hazard_lava",
+          "x": 1500,
+          "y": 480,
+          "width": 170,
+          "height": 120,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            { "name": "is_sensor", "type": "bool", "value": true },
+            { "name": "dano", "type": "int", "value": 4 },
+            { "name": "rebote_y", "type": "float", "value": -15.0 },
+            { "name": "tipo_peligro", "type": "string", "value": "LAVA_TERMICA" }
+          ]
+        },
+        {
+          "id": 303,
+          "name": "fosa_lava_3",
+          "class": "hazard_lava",
+          "x": 1900,
+          "y": 480,
+          "width": 160,
+          "height": 120,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            { "name": "is_sensor", "type": "bool", "value": true },
+            { "name": "dano", "type": "int", "value": 4 },
+            { "name": "rebote_y", "type": "float", "value": -15.0 },
+            { "name": "tipo_peligro", "type": "string", "value": "LAVA_TERMICA" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Mecanismo_Esclusa",
+      "type": "objectgroup",
+      "color": "#ffaa00",
+      "draworder": "topdown",
+      "visible": true,
+      "opacity": 1,
+      "x": 0,
+      "y": 0,
+      "objects": [
+        {
+          "id": 401,
+          "name": "techo_tunel_previo",
+          "class": "techo_tunel",
+          "x": 1900,
+          "y": 240,
+          "width": 200,
+          "height": 30,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            { "name": "body_type", "type": "string", "value": "static" },
+            { "name": "friction", "type": "float", "value": 0.3 }
+          ]
+        },
+        {
+          "id": 402,
+          "name": "puerta_esclusa_A",
+          "class": "puerta_shutter",
+          "x": 2100,
+          "y": 200,
+          "width": 24,
+          "height": 280,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            { "name": "body_type", "type": "string", "value": "kinematic" },
+            { "name": "id_puerta", "type": "int", "value": 1 },
+            { "name": "tipo_puerta", "type": "string", "value": "ENTRADA" }
+          ]
+        },
+        {
+          "id": 403,
+          "name": "puerta_esclusa_B",
+          "class": "puerta_shutter",
+          "x": 2440,
+          "y": 200,
+          "width": 24,
+          "height": 280,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            { "name": "body_type", "type": "string", "value": "kinematic" },
+            { "name": "id_puerta", "type": "int", "value": 2 },
+            { "name": "tipo_puerta", "type": "string", "value": "SALIDA" }
+          ]
+        },
+        {
+          "id": 404,
+          "name": "techo_esclusa",
+          "class": "techo_esclusa",
+          "x": 2100,
+          "y": 200,
+          "width": 340,
+          "height": 30,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            { "name": "body_type", "type": "string", "value": "static" }
+          ]
+        },
+        {
+          "id": 405,
+          "name": "sensor_presurizacion",
+          "class": "sensor_presurizacion",
+          "x": 2140,
+          "y": 230,
+          "width": 260,
+          "height": 250,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            { "name": "is_sensor", "type": "bool", "value": true },
+            { "name": "evento", "type": "string", "value": "OFERTA_3_CARTAS" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Arena_Jefe",
+      "type": "objectgroup",
+      "color": "#990000",
+      "draworder": "topdown",
+      "visible": true,
+      "opacity": 1,
+      "x": 0,
+      "y": 0,
+      "objects": [
+        {
+          "id": 501,
+          "name": "muro_oeste_wall_slide",
+          "class": "muro_arena_izq",
+          "x": 2440,
+          "y": 180,
+          "width": 20,
+          "height": 300,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            { "name": "body_type", "type": "string", "value": "static" },
+            { "name": "escalable_wall_kick", "type": "bool", "value": true },
+            { "name": "friction", "type": "float", "value": 0.2 }
+          ]
+        },
+        {
+          "id": 502,
+          "name": "muro_este_wall_slide",
+          "class": "muro_arena_der",
+          "x": 3420,
+          "y": 180,
+          "width": 20,
+          "height": 300,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            { "name": "body_type", "type": "string", "value": "static" },
+            { "name": "escalable_wall_kick", "type": "bool", "value": true },
+            { "name": "friction", "type": "float", "value": 0.2 }
+          ]
+        },
+        {
+          "id": 503,
+          "name": "techo_solido_arena",
+          "class": "techo_arena",
+          "x": 2440,
+          "y": 180,
+          "width": 1000,
+          "height": 30,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            { "name": "body_type", "type": "string", "value": "static" }
+          ]
+        },
+        {
+          "id": 504,
+          "name": "trigger_bloqueo_camara",
+          "class": "camara_lock",
+          "x": 2460,
+          "y": 180,
+          "width": 60,
+          "height": 300,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            { "name": "is_sensor", "type": "bool", "value": true },
+            { "name": "congelar_camara_x", "type": "float", "value": 2440.0 }
+          ]
+        },
+        {
+          "id": 505,
+          "name": "spawn_burn_dinorex",
+          "class": "entidad_boss",
+          "point": true,
+          "x": 3150,
+          "y": 400,
+          "width": 0,
+          "height": 0,
+          "rotation": 0,
+          "visible": true,
+          "properties": [
+            { "name": "tipo_boss", "type": "int", "value": 1 },
+            { "name": "nombre", "type": "string", "value": "BURN_DINOREX" },
+            { "name": "hp_base", "type": "int", "value": 32 }
+          ]
+        }
+      ]
+    }
+  ],
+  "nextlayerid": 8,
+  "nextobjectid": 506
+}

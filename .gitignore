@@ -1,0 +1,16 @@
+# Carpetas secundarias y copias locales (mantener solo el proyecto oficial Prueba33.3 -1)
+PruebafuncionalConMapa/Copias/
+PruebafuncionalConMapa/Prueba33.3 -1 - copia/
+lista sprites.txt
+
+# Artefactos compilados, backups y archivos temporales de B4A
+**/Objects/
+**/AutoBackups/
+**/_backup/
+**/scratch/
+*.b4a.meta
+*.apk
+*.aab
+*.keystore
+*.jks
+*.bak
